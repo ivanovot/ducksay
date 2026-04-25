@@ -1,7 +1,7 @@
 # ducksay
 coway but ducksay
 
-``` shell
+```
 $ ducksay Hello ducks!
  --------------
 < Hello ducks! >
